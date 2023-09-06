@@ -44,7 +44,7 @@ Authentication
 
 # USER POST IMAGES
 
-##GET /images/:postId 			// Get Post Image(s)
+## GET /images/:postId 			// Get Post Image(s)
 Authorization
 Authentication
 
