@@ -1,4 +1,6 @@
-![1kJy42T](https://github.com/DudeWithOneLeg/Linque/assets/121131364/7cbd3e75-e1f1-4a93-8d07-824efcc59f18)
+
+![Capstone Diagram (1)](https://github.com/DudeWithOneLeg/Linque/assets/121131364/12f4d434-399e-40ec-a157-9a27a70a665e)
+
 
 # Backend Routes
 
