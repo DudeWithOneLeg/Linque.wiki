@@ -24,7 +24,7 @@ Authentication
 Authorization
 Authentication
 
-	# COMMENTS
+# COMMENTS
 
 ## GET /comments/:postId
 Authorization
@@ -64,7 +64,7 @@ Authentication
 Authorization
 Authentication
 
-	# USER EVENTS
+# USER EVENTS
 
 ## GET /events/:userId			//Get a Users Events
 Authorization
@@ -82,7 +82,7 @@ Authentication
 Authorization
 Authentication
 
-	FRIENDS
+# FRIENDS
 
 ## GET /friends/:userId
 Authorization
@@ -99,7 +99,7 @@ Authentication
 Authorization
 Authentication
 
-	# CHAT BOT CONVO
+# CHAT BOT CONVO
 
 ## GET /chats/:userId
 Authorization
