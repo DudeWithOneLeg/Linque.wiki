@@ -2,118 +2,118 @@
 
 # Backend Routes
 
-### USER POSTS
+# USER POSTS
 
-## GET /posts  // All posts
-Authorization
-Authentication
+## GET /posts  
+* Authorization
+* Authentication
 
-## GET /posts/:userId // Users posts
-Authorization
-Authentication
+## GET /posts/:userId 
+* Authorization
+* Authentication
 
 ## POST /posts
 Authorization
 Authentication
 
 ## PUT /posts/:postId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## DELETE /posts/:postId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 # COMMENTS
 
 ## GET /comments/:postId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## POST/comments/:postId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## PUT /comments/:postId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## DELETE /comments/:commentId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 # USER POST IMAGES
 
-## GET /images/:postId 			// Get Post Image(s)
-Authorization
-Authentication
+## GET /images/:postId 			
+* Authorization
+* Authentication
 
-## GET /images/:userId 			// Get User images
-Authorization
-Authentication
+## GET /images/:userId 			
+* Authorization
+* Authentication
 
-## POST /images/:postId 		//Create Image for a Post
-Authorization
-Authentication
+## POST /images/:postId 		
+* Authorization
+* Authentication
 
 ## PUT /images/:imageId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## DELETE /images/:imageId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 # USER EVENTS
 
-## GET /events/:userId			//Get a Users Events
-Authorization
-Authentication
+## GET /events/:userId			
+* Authorization
+* Authentication
 
 ## POST /events
-Authorization
-Authentication	
+* Authorization
+* Authentication	
 	
 ## PUT /events/:eventId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## DELETE /events/:eventId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 # FRIENDS
 
 ## GET /friends/:userId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## POST /friends/:userId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## PUT /friends/:userId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## DELETE /friends/:userId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 # CHAT BOT CONVO
 
 ## GET /chats/:userId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## POST /chats/:userId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## PUT /chats/:chatId
-Authorization
-Authentication
+* Authorization
+* Authentication
 
 ## DELETE /chats/:chatId
-Authorization
-Authentication
+* Authorization
+* Authentication
