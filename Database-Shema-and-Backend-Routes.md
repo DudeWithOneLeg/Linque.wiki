@@ -87,7 +87,8 @@ Authentication
 ## GET /friends/:userId
 Authorization
 Authentication
-POST /friends/:userId
+
+## POST /friends/:userId
 Authorization
 Authentication
 
